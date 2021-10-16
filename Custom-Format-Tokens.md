@@ -22,9 +22,9 @@ Main content tokens are valid for the main template in the "Test File Contents" 
 | ExplicitConstructor | The constructor for the tested class, with all dependencies from mock fields passed in. _Also usable in the Test Method Invoke/Empty templates._ | new LoggerService(<br/>&nbsp;&nbsp;&nbsp;&nbsp;this.subSomeInterface,<br/>&nbsp;&nbsp;&nbsp;&nbsp;this.subSomeOtherInterface) |
 | TodoConstructor | The constructor for the tested class, with "TODO" for all the arguments. This is used when there is no mock framework present. _Also usable in the Test Method Invoke/Empty templates._ | new LoggerService(TODO, TODO) |
 
-# Interface content tokens
+# Mock dependency tokens
 
-Interface tokens are valid for the mock field declaration format, mock field initialization format and mock object reference format. They refer to a mocked dependency that's being passed in to the tested class. For each example in the following table, assume the type is `IStorage&lt;string>`.
+Mock dependency tokens are valid for the mock field declaration format, mock field initialization format and mock object reference format. They refer to a mocked dependency that's being passed in to the tested class. For each example in the following table, assume the type is `IStorage<string>`.
 
 | Token | Description | Example |
 | --- | --- | --- |
